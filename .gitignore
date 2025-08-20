@@ -1,0 +1,23 @@
+AuditoriaRiesgos/src/.DS_Store
+# Artefactos / grandes
+AuditoriaMovil/app/media/apk/
+AuditoriaMovil/app/logs/
+*.log
+
+# Android/Gradle típicos
+/build/
+/bin/
+/.gradle/
+/local.properties
+*.iml
+
+# Paquetes y binarios
+*.apk
+*.aab
+*.zip
+*.jar
+*.keystore
+
+# IDE
+/.idea/
+/.vscode/
